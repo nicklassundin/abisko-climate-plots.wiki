@@ -5,11 +5,14 @@ All default charts:`https://nicklassundin.github.io/abisko-climate-plots/view.ht
 ### Options
 #### Debug
 * Debug information, chart ID and chart number.
+<br />
 `https://nicklassundin.github.io/abisko-climate-plots/view.html&debug=true`
 #### Charts
  * Request of certain charts can be made by:
+<br />
 `https://nicklassundin.github.io/abisko-climate-plots/view.html&ID=[chart ID]`
  * Multiple charts in order:
+<br />
 `https://nicklassundin.github.io/abisko-climate-plots/view.html&ID=[chart ID],[other chart ID]`
 
 ## Documentation
@@ -35,6 +38,7 @@ Moving Averages are is based on Simple Moving Average. with range of 10 years.
 ## Dependencies
 **Papaparse** `https://github.com/mholt/PapaParse`
 Parse csv, under License: MIT
+<br />
 **High Charts** `https://github.com/highcharts/highcharts`
 Charts drawing, under License: [place holder]
 

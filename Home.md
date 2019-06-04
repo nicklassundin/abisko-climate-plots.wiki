@@ -4,12 +4,12 @@
 All default charts:`https://nicklassundin.github.io/abisko-climate-plots/view.html`
 ### Options
 #### Debug
-* Debug information, chart ID and chart number.
+* Debug information, chart ID and chart number.<br />
 `https://nicklassundin.github.io/abisko-climate-plots/view.html&debug=true`
 #### Charts
- * Request of certain charts can be made by:
+ * Request of certain charts can be made by:<br />
 `https://nicklassundin.github.io/abisko-climate-plots/view.html&ID=[chart ID]`
- * Multiple charts in order:
+ * Multiple charts in order:<br />
 `https://nicklassundin.github.io/abisko-climate-plots/view.html&ID=[chart ID],[other chart ID]`
 
 ## Documentation

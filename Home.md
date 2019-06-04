@@ -1,11 +1,10 @@
 # Abisko Climate Plots [placeholder name]
-lispsum...
+[Description of project with clear objects]
 ## Charts
 All default charts:`https://nicklassundin.github.io/abisko-climate-plots/view.html`
-
 ### Options
 #### Debug
-Debug information, chart ID and chart number.
+* Debug information, chart ID and chart number.
 `https://nicklassundin.github.io/abisko-climate-plots/view.html&debug=true`
 #### Charts
  * Request of certain charts can be made by:
@@ -26,12 +25,18 @@ lispsum...
 lispsum...
 
 ## Analysis
-lispsum...
-lispsum...
+### Moving Average
+Moving Averages are is based on Simple Moving Average. with range of 10 years. 
+### Variance
+
+
+### Linear Regression
 
 ## Dependencies
-lispsum...
-lispsum...
+**Papaparse** `https://github.com/mholt/PapaParse`
+Parse csv, under License: MIT
+**High Charts** `https://github.com/highcharts/highcharts`
+Charts drawing, under License: [place holder]
 
 ## Contribute 
 lispsum...

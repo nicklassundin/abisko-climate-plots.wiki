@@ -1,7 +1,18 @@
 # Abisko Climate Plots [placeholder name]
 lispsum...
 ## Charts
-lispsum...
+All default charts:`https://nicklassundin.github.io/abisko-climate-plots/view.html`
+
+### Options
+#### Debug
+Debug information, chart ID and chart number.
+`https://nicklassundin.github.io/abisko-climate-plots/view.html&debug=true`
+#### Charts
+ * Request of certain charts can be made by:
+`https://nicklassundin.github.io/abisko-climate-plots/view.html&ID=[chart ID]`
+ * Multiple charts in order:
+`https://nicklassundin.github.io/abisko-climate-plots/view.html&ID=[chart ID],[other chart ID]`
+
 ## Documentation
 lispsum...
 lispsum...

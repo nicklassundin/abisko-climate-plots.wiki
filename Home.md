@@ -39,7 +39,7 @@ Parse csv, under License: MIT
 **High Charts** `https://github.com/highcharts/highcharts`
 Charts drawing, under License: [place holder]
 <br />
-**Custom Events** `https://github.com/blacklabel`
+**Custom Events** `https://github.com/blacklabel/custom_events/`
 plugin for High Charts, under Licence: Creative Commons Public Licence
 
 ## Contribute 

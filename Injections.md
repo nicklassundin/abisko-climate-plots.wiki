@@ -1,15 +1,15 @@
 
 # Squarespace injections
 Blog Header Code Injection
-**
+```html
 <!-- Visualizing Change Plots -->
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
 <script src="https://nicklassundin.github.io/abisko-climate-plots/static/bundle.js"></script>
 <link rel="stylesheet" href="https://nicklassundin.github.io/abisko-climate-plots/css/styles.css">
 <!-- End Visualizing Change Plots -->
-**
+```
 Blog Post Item Code Injection
-**
+```html
 <!-- Visualizing Change Plots -->
 <script> 
   var trig = function(){
@@ -27,6 +27,5 @@ Blog Post Item Code Injection
   }
   	window.onload = trig();
 </script>
-
 <!-- End Visualizing Change Plots -->
-**
+```

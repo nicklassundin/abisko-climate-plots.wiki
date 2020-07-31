@@ -1,5 +1,10 @@
 
 # Squarespace injections
+Code Block
+```html
+<div id="mark" class="[set id]">[station id]</div>
+```
+
 Blog Header Code Injection
 ```html
 <!-- Visualizing Change Plots -->

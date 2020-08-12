@@ -1,6 +1,7 @@
-Release Branch : ![Unit test](https://github.com/nicklassundin/abisko-climate-plots/workflows/Unit%20test/badge.svg?branch=release) 
-<br />
-Developer Branch : ![Unit test](https://github.com/nicklassundin/abisko-climate-plots/workflows/Unit%20test/badge.svg?branch=development)
+| Branch | Status |
+|----------|------|
+| Release | ![Unit test](https://github.com/nicklassundin/abisko-climate-plots/workflows/Unit%20test/badge.svg?branch=release) |
+| Developer | ![Unit test](https://github.com/nicklassundin/abisko-climate-plots/workflows/Unit%20test/badge.svg?branch=development) |
 
 # Abisko Climate Plots [placeholder name]
 [Description of project with clear objects]

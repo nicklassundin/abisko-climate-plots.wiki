@@ -1,4 +1,5 @@
-![Node.js CI](https://github.com/nicklassundin/abisko-climate-plots/workflows/Node.js%20CI/badge.svg?branch=master)
+![Ubuntu Test CI](https://github.com/nicklassundin/abisko-climate-plots/workflows/Ubuntu%20Test%20CI/badge.svg)
+![Windows Test CI](https://github.com/nicklassundin/abisko-climate-plots/workflows/Windows%20Test%20CI/badge.svg)
 
 # Abisko Climate Plots [placeholder name]
 [Description of project with clear objects]

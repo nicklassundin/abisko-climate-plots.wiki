@@ -1,5 +1,6 @@
-![Ubuntu Test CI](https://github.com/nicklassundin/abisko-climate-plots/workflows/Ubuntu%20Test%20CI/badge.svg)
-![Windows Test CI](https://github.com/nicklassundin/abisko-climate-plots/workflows/Windows%20Test%20CI/badge.svg)
+Release Branch : ![Unit test](https://github.com/nicklassundin/abisko-climate-plots/workflows/Unit%20test/badge.svg?branch=release)
+Master Branch : ![Unit test](https://github.com/nicklassundin/abisko-climate-plots/workflows/Unit%20test/badge.svg?branch=master)
+Developer Branch : ![Unit test](https://github.com/nicklassundin/abisko-climate-plots/workflows/Unit%20test/badge.svg?branch=development)
 
 # Abisko Climate Plots [placeholder name]
 [Description of project with clear objects]

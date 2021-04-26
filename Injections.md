@@ -4,6 +4,8 @@ Code Block
 ```html
 <div id="mark" class="[set id]">[station id]</div>
 ```
+Where [set id] are defined in 'root/config/preset/*.json'. 
+[station id] example are 'abisko' or '53430' (Lund by SMHI data)
 
 Blog Header Code Injection
 ```html

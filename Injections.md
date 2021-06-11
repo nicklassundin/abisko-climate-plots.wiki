@@ -11,7 +11,7 @@ Blog Header Code Injection
 ```html
 <!-- Visualizing Change Plots -->
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-<script src="https://acp.k8s.glimworks.se/static/bundle.js"></script>
+<script src="https://acp.k8s.glimworks.se/client/bundle.js"></script>
 <link rel="stylesheet" href="https://acp.k8s.glimworks.se/css/styles.css">
 <!-- End Visualizing Change Plots -->
 ```

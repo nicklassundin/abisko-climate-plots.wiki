@@ -11,8 +11,8 @@ Blog Header Code Injection
 ```html
 <!-- Visualizing Change Plots -->
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-<script src="https://nicklassundin.github.io/abisko-climate-plots/static/bundle.js"></script>
-<link rel="stylesheet" href="https://nicklassundin.github.io/abisko-climate-plots/css/styles.css">
+<script src="https://acp.k8s.glimworks.se/static/bundle.js"></script>
+<link rel="stylesheet" href="https://acp.k8s.glimworks.se/css/styles.css">
 <!-- End Visualizing Change Plots -->
 ```
 Blog Post Item Code Injection
@@ -25,7 +25,7 @@ Blog Post Item Code Injection
     console.log(s)
     div.innerHTML = "";
     div.setAttribute("id","mark"+s);
-    var test =   "https://nicklassundin.github.io/abisko-climate-plots";
+    var test = "https://acp.k8s.glimworks.se";
     var tmp = new URL(location.href+s);
     lib.renderSets(div, 
                    div.getAttribute("class"),

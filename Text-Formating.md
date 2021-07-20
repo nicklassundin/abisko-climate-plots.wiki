@@ -1,4 +1,5 @@
 # Formating works with [markdown](https://www.markdownguide.org/cheat-sheet/)
+Mind that some textfield may poorer with formating, recommanded limited to caption part of plots.
 # Tags pragramatic hooks
 |inline|example|explenation|
 |------|-------|-----------|

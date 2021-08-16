@@ -1,5 +1,5 @@
 # CSS
 ## IDs
-* title: <br> class: .title
-* subtitle: <br> class: .title
-* caption:<br> class: .caption
+* title: <br> class: .highcharts-title 
+* subtitle: <br> class: .highcharts-subtitle
+* caption:<br> class: .highcharts-caption

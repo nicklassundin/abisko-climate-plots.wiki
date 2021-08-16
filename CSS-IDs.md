@@ -1,4 +1,5 @@
 # CSS
 ## IDs
-* header: <br> class: .title
+* title: <br> class: .title
+* subtitle: <br> class: .title
 * caption:<br> class: .caption

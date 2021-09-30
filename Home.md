@@ -38,6 +38,7 @@ Moving Averages are is based on Simple Moving Average. with range of 10 years.
 ### Linear Regression
 
 ## Dependencies
+![](https://status.david-dm.org/gh/nicklassundin/abisko-climate-plots.svg)
 **Papaparse** `https://github.com/mholt/PapaParse`
 Parse csv, under License: MIT
 <br />
